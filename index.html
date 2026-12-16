@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reino das Lendas — A Jornada</title>
+<link rel="stylesheet" href="styles.css">
+<script src="scripts.js" defer></script>
+</head>
+<body>
+<main class="game-shell">
+  <header class="game-header">
+    <p class="eyebrow">✦ Desafio do Reino ✦</p>
+    <h1>Reino das Lendas</h1>
+    <p class="subtitle" id="subtitle">Complete os desafios e enfrente o guardião do reino.</p>
+    <div class="level-track" id="levelTrack">
+      <span class="level-chip active">NÍVEL 1</span>
+      <span class="level-chip">NÍVEL 2</span>
+      <span class="level-chip">BOSS</span>
+    </div>
+    <div class="status" aria-live="polite">
+      <span>Movimentos: <strong id="moves">0</strong></span>
+      <span>Pares: <strong id="pairs">0</strong>/<strong id="pairTotal">6</strong></span>
+      <span>Vidas: <strong id="lives">❤️❤️❤️</strong></span>
+    </div>
+  </header>
+
+  <section id="bossPanel" class="boss-panel hidden" aria-live="polite">
+    <div class="boss-art" id="bossArt">🐉</div>
+    <div class="boss-info">
+      <div class="boss-title-row"><strong id="bossName">Guardião do Reino</strong><span id="bossHpText">HP 12/12</span></div>
+      <div class="hp-track"><div id="bossHpBar" class="hp-fill"></div></div>
+      <p id="bossStatus">O dragão despertou!</p>
+      <div class="boss-timer-row"><strong>⏳ Temporizador do ataque</strong><span id="bossTimerText">Ataque em: 25s</span></div>
+      <div class="boss-timer-track"><div id="bossTimerBar" class="boss-timer-fill"></div></div>
+    </div>
+  </section>
+
+  <section class="memory-game" id="memoryGame" aria-label="Tabuleiro do jogo da memória"></section>
+  <section class="status-slots" aria-label="Inventário de habilidades">
+    <p>STATUS — TOQUE PARA USAR · SEGURE PARA LER</p>
+    <div class="status-slot-row" id="statusSlots">
+      <button class="status-slot" type="button" aria-label="Espaço vazio" disabled></button>
+      <button class="status-slot" type="button" aria-label="Espaço vazio" disabled></button>
+      <button class="status-slot" type="button" aria-label="Espaço vazio" disabled></button>
+      <button class="status-slot" type="button" aria-label="Espaço vazio" disabled></button>
+      <button class="status-slot" type="button" aria-label="Espaço vazio" disabled></button>
+    </div>
+  </section>
+  <div id="skillEffect" class="skill-effect" aria-live="polite"></div>
+  <p id="message" class="message" aria-live="polite">Vire duas cartas para encontrar um par.</p>
+  <button id="restart" class="restart-button">↻ Reiniciar jornada</button>
+  <footer><span>Um desafio de memória no Reino das Lendas.</span><small class="author-credit">Autor: Vitor S.</small></footer>
+
+<section id="victoryModal" class="victory-modal hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="victoryTitle">
+  <div class="victory-card">
+    <div class="victory-crown">👑</div>
+    <p class="eyebrow">✦ O REINO ESTÁ SALVO ✦</p>
+    <h2 id="victoryTitle">Vitória lendária!</h2>
+    <p class="victory-copy">O Dragão Ancestral foi derrotado. Sua coragem entrou para a história!</p>
+    <div class="final-score-panel"><span>SUA PONTUAÇÃO</span><strong id="finalScore">0 pontos</strong></div>
+    <div class="best-runs">
+      <h3>🏆 Melhores jornadas</h3>
+      <ol id="bestRunsList"></ol>
+      <p class="rank-note">As 5 melhores pontuações ficam salvas neste dispositivo.</p>
+    </div>
+    <div class="victory-actions">
+      <button id="victoryRestart" class="restart-button" type="button">↻ Jogar novamente</button>
+      <button id="victoryClose" class="victory-close" type="button">Fechar</button>
+    </div>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

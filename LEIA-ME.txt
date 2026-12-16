@@ -1,0 +1,57 @@
+REINO DAS LENDAS — HABILIDADES DE CARTAS E VIDAS AJUSTADAS
+
+VIDAS:
+- Nível 1: 5 corações.
+- Nível 2: 7 corações.
+- Nível Boss: 10 corações.
+- Ao acertar pares nos níveis 1 e 2, recupera 1 coração sem ultrapassar o máximo do nível.
+- No Boss, o ataque do temporizador causa dano quando chega a zero.
+
+HABILIDADES (obtidas ao encontrar o par do símbolo):
+- ⚔️ Espada: duas tentativas completas de combinação. Se ambas forem erradas, o jogador recebe no máximo 1 dano no total.
+- 🛡️ Escudo: bloqueia o próximo dano recebido em qualquer nível, seja por erro ou ataque do Boss. É consumido ao bloquear.
+- 🏹 Arco: ao virar a próxima primeira carta, encontra automaticamente o par correspondente.
+- Cada habilidade é guardada automaticamente no primeiro espaço livre. Existem cinco espaços.
+- Toque em um ícone para ativar. Mantenha pressionado para consultar a descrição (dica nativa do botão).
+- Cada habilidade possui um efeito visual ao ser ativada.
+- Se os cinco espaços estiverem ocupados, uma nova habilidade não é adicionada.
+- O inventário e as habilidades ainda não usadas permanecem guardados ao avançar do nível 1 para o 2 e do nível 2 para o Boss.
+- Efeitos já ativados e ainda pendentes (espada, escudo ou arco) também continuam ativos durante a transição.
+- Ao reiniciar a jornada pelo botão Reiniciar, o inventário e os efeitos ativos são zerados.
+
+BOSS:
+- Mantém 12 HP. Pares encontrados reduzem o HP.
+- A cada dois erros, o Boss alterna entre embaralhar cartas e restaurar um par encontrado.
+
+INSTALAÇÃO:
+Extraia o ZIP e substitua index.html, styles.css e scripts.js no projeto SPCK.
+
+
+CORRECOES DO DRAGAO (VERSAO 04/12/2026):
+- A entrada do Dragao Ancestral agora tem animacao propria de despertar; o personagem permanece como dragao durante toda a luta.
+- A cada 15 segundos, o temporizador sorteia um ataque: baforada (causa 1 dano, bloqueavel pelo escudo) ou golpe de asas (embaralha as cartas ainda nao encontradas).
+- O ataque de embaralhar nao altera nem recupera o HP do Boss.
+- O poder especial ativado a cada dois erros continua alternando entre embaralhar e restaurar um par. A restauracao de par recupera somente 1 HP do Boss, conforme a regra anterior; nunca restaura a vida toda.
+
+
+PROGRESSAO ATUALIZADA (05/12/2026):
+- Nível 1: 5 corações.
+- Nível 2: 7 corações.
+- Nível Boss: 10 corações.
+- Status guardados e efeitos ativos atravessam as transições entre níveis.
+
+
+CORREÇÃO DO BOSS (05/12/2026):
+- O Dragão Ancestral não recupera HP.
+- O embaralhamento afeta somente cartas ainda não encontradas.
+- Pares encontrados permanecem virados, marcados como concluídos e fixos no tabuleiro.
+- O movimento especial após erros não restaura pares; apenas embaralha as cartas restantes.
+
+
+ATUALIZAÇÃO — TEMPO DO BOSS E TELA DE VITÓRIA:
+- O temporizador do Boss foi aumentado para 25 segundos por ataque.
+- O embaralhamento tem intervalo mínimo de 40 segundos, inclusive entre ataques especiais por erro, para evitar spam.
+- Ao derrotar o Dragão Ancestral, aparece uma tela de vitória com a pontuação final.
+- A pontuação considera pares encontrados, vidas restantes e quantidade total de movimentos na jornada.
+- As cinco melhores pontuações ficam salvas localmente neste dispositivo pelo armazenamento do navegador.
+- O ranking não é compartilhado entre dispositivos.
